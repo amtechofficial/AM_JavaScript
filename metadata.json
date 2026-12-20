@@ -1,0 +1,6 @@
+{
+  "name": "AMTECH JavaScript World",
+  "description": "A gamified, interactive JavaScript learning platform where college students learn through hands-on coding, visual execution labs, debugging challenges, and progressive worlds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

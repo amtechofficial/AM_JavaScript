@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme {
+  --color-amtech-bg: #080F1D;
+  --color-amtech-surface: #111C2E;
+  --color-amtech-surface-alt: #16233A;
+  --color-amtech-inset: #050A14;
+  --color-amtech-blue: #0B3A75;
+  --color-amtech-blue-hover: #0F4C99;
+  --color-amtech-yellow: #F7DF1E;
+  --color-amtech-yellow-hover: #FFE838;
+  --color-amtech-text: #F5F7FA;
+  --color-amtech-muted: #AAB6C8;
+  --color-amtech-border: #1E2D45;
+  --color-amtech-success: #35C98A;
+  --color-amtech-error: #FF5C69;
+
+  --font-display: "Outfit", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #080F1D;
+    color: #F5F7FA;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    letter-spacing: 0.005em;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  code, pre, textarea.code-font {
+    font-family: var(--font-mono);
+  }
+
+  :focus-visible {
+    outline: 2px solid #F7DF1E;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Clean dark scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080F1D;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E2D45;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2C4163;
+}
+
+/* Syntax highlight tokens for dark editor */
+.tok-kw { color: #7CC4FA; font-weight: 500; }
+.tok-str { color: #96E0B4; }
+.tok-num { color: #F7DF1E; }
+.tok-fn { color: #FBD38D; }
+.tok-cmt { color: #617492; font-style: italic; }
+.tok-bool { color: #F59E8B; }
+.tok-op { color: #9CB3D1; }
+
+/* Code editor overlay alignment */
+.editor-layer {
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  line-height: 1.65;
+  tab-size: 2;
+  letter-spacing: 0px;
+  word-spacing: 0px;
+  white-space: pre;
+}
+
+/* Subtle architectural grid background */
+.amtech-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(30, 45, 69, 0.28) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 45, 69, 0.28) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
